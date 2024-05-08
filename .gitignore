@@ -1,3 +1,4 @@
+#MacOS
 .DS_Store
 
 # LTSpice
@@ -27,8 +28,6 @@
 _autosave-*
 _autosave*
 *.tmp
-*-save.pro
-*-save.kicad_pcb
 fp-info-cache
 
 # Netlist files (exported from Eeschema)
@@ -40,6 +39,23 @@ fp-info-cache
 
 # Exported BOM files
 *.xml
+
+#STM32CubeIDE
+.metadata
+Program/bin/
+Program/tmp/
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+Program/Debug/
+Program/RemoteSystemsTepFiles/
+*.chm
+*.settings.xml
+Program/*.xml
+*.launch
 
 #Uncleaned fabrication files
 **/production

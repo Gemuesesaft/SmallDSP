@@ -8,23 +8,21 @@ environment and pretty powerful for its price.
 
 Current status:
 - Dual: Rev 1.1: Layout finished, functionality has to be validated.
-- Maxi: Rev 1.0: Layout finished, ,prototype ordered, 
-    functionality has to be validated.
-- Multi: Rev 1.0: Schematic unfinished.
+- Maxi: Rev 1.0 functional, layout of rev 2.0 almost finished.
+        AES17 audio measurements of rev 1.0 available. 
 - Mini: Nothing done yet.
 - Micro: Nothing done yet.
 - Digi: Nothing done yet.
 
 
-I've planed for 6 different modules:
+I've planed for 5 different modules:
 
 - A compact one with two analogue input and output channels (SmallDSP Dual).
 - A very small with only digital I2S IOs (SmallDSP Digi).
 - A very small module with only one analogue input and output (SmallDSPMini).
 - A similar than the Mini, but with and Microphone preamp (SmallDSP Micro). 
     Perhaps powered by phantom power.
-- One with 16 analogue IOs (SmallDSP Multi).
-- And one with 32 analogue IOs (SmallDSP Maxi).
+- And one with up to 32 analogue IOs (SmallDSP Maxi).
 
 There are three different versions of the used DSP Chip:
 - The ADAU1463WBCPZ150. This is a slower version (max. 150MHz) with 48kWords 
@@ -32,7 +30,7 @@ There are three different versions of the used DSP Chip:
     like the Dual, Mini or Micro.
 - The ADAU1463WBCPZ300. This is a faster version (max. 300MHz) with the same
     48kWords data memory and 16kWords program memory. Well suited for heavy
-    processing or many channels, for example the Multi or Maxi.
+    processing or many channels, for example the Maxi.
 - And the ADAU1467WBCPZ300. This is also a faster version (max. 300MHz) with
     more memory 80kWords data and 24kWords program memory. The expanded memory
     is useful if long delays on multiple channels are required.

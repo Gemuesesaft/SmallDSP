@@ -1,0 +1,637 @@
+(footprint "Jack_XLR_Neutrik_NC3MAAH_Horizontal"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "AA Series, 3 pole male XLR receptacle, grounding: separate ground contact to mating connector shell and front panel, horizontal PCB mount, https://www.neutrik.com/en/product/nc3maah")
+	(tags "neutrik xlr aa")
+	(property "Reference" "J6"
+		(at 3.81 -3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "e46c50ab-cb3a-4ee1-b521-5fae8c5a232c")
+		(effects
+			(font
+				(face "Helvetica Neue")
+				(size 0.8 0.8)
+				(thickness 0.15)
+				(bold yes)
+			)
+		)
+		(render_cache "J6" 0
+			(polygon
+				(pts
+					(xy 3.735945 -2.915369) (xy 3.735945 -3.468334) (xy 3.559309 -3.468334) (xy 3.559309 -2.924943)
+					(xy 3.557865 -2.884702) (xy 3.55755 -2.880393) (xy 3.54894 -2.841331) (xy 3.54739 -2.837602) (xy 3.522191 -2.806953)
+					(xy 3.519839 -2.805362) (xy 3.482397 -2.793821) (xy 3.465911 -2.793052) (xy 3.426745 -2.798301)
+					(xy 3.414717 -2.803212) (xy 3.384366 -2.829683) (xy 3.38365 -2.830763) (xy 3.368919 -2.868414)
+					(xy 3.368018 -2.872968) (xy 3.363805 -2.912719) (xy 3.363524 -2.927092) (xy 3.363524 -2.963045)
+					(xy 3.203691 -2.963045) (xy 3.203691 -2.893289) (xy 3.205886 -2.853638) (xy 3.213369 -2.814341)
+					(xy 3.226162 -2.77957) (xy 3.246838 -2.743956) (xy 3.27235 -2.713953) (xy 3.285757 -2.701998) (xy 3.320186 -2.678565)
+					(xy 3.358505 -2.661265) (xy 3.370167 -2.657448) (xy 3.409135 -2.648086) (xy 3.449199 -2.643497)
+					(xy 3.46806 -2.642989) (xy 3.510766 -2.644723) (xy 3.553234 -2.65082) (xy 3.593496 -2.662742) (xy 3.610893 -2.670735)
+					(xy 3.644365 -2.691403) (xy 3.674192 -2.717585) (xy 3.691982 -2.739709) (xy 3.711489 -2.774239)
+					(xy 3.724996 -2.813733) (xy 3.727934 -2.828418) (xy 3.733411 -2.868431) (xy 3.735875 -2.907898)
+				)
+			)
+			(polygon
+				(pts
+					(xy 4.158795 -3.467986) (xy 4.197916 -3.463821) (xy 4.237523 -3.454071) (xy 4.245676 -3.451285)
+					(xy 4.281366 -3.435331) (xy 4.315289 -3.412842) (xy 4.319466 -3.409447) (xy 4.347676 -3.380816)
+					(xy 4.370391 -3.346604) (xy 4.376745 -3.33403) (xy 4.390679 -3.295626) (xy 4.398527 -3.255745)
+					(xy 4.246706 -3.255745) (xy 4.235978 -3.2848) (xy 4.210754 -3.317099) (xy 4.181413 -3.335893) (xy 4.140998 -3.343282)
+					(xy 4.103972 -3.337744) (xy 4.069483 -3.318076) (xy 4.043691 -3.290037) (xy 4.023761 -3.256332)
+					(xy 4.009204 -3.218572) (xy 3.999142 -3.178369) (xy 3.993574 -3.143807) (xy 3.990153 -3.104315)
+					(xy 3.992498 -3.102166) (xy 4.007307 -3.122209) (xy 4.035174 -3.150392) (xy 4.068897 -3.172117)
+					(xy 4.088777 -3.180339) (xy 4.129118 -3.190252) (xy 4.170307 -3.193219) (xy 4.189202 -3.192457)
+					(xy 4.229576 -3.185573) (xy 4.269176 -3.171531) (xy 4.286833 -3.162868) (xy 4.321554 -3.140471)
+					(xy 4.351437 -3.113108) (xy 4.359039 -3.104013) (xy 4.381511 -3.069728) (xy 4.39755 -3.031628)
+					(xy 4.400985 -3.020228) (xy 4.4094 -2.98004) (xy 4.412205 -2.939402) (xy 4.410644 -2.906215) (xy 4.404496 -2.867457)
+					(xy 4.39247 -2.827441) (xy 4.381553 -2.802382) (xy 4.361238 -2.767907) (xy 4.336197 -2.737169)
+					(xy 4.317036 -2.719058) (xy 4.284951 -2.695785) (xy 4.248855 -2.677183) (xy 4.216138 -2.665746)
+					(xy 4.177637 -2.658057) (xy 4.136504 -2.655494) (xy 4.104229 -2.656731) (xy 4.064509 -2.662226)
+					(xy 4.02435 -2.673664) (xy 3.988981 -2.690665) (xy 3.981746 -2.695147) (xy 3.948342 -2.720121)
+					(xy 3.919556 -2.749369) (xy 3.895387 -2.782891) (xy 3.887025 -2.79739) (xy 3.869031 -2.835694)
+					(xy 3.856393 -2.872681) (xy 3.847125 -2.912047) (xy 3.84501 -2.924357) (xy 4.004613 -2.924357)
+					(xy 4.005138 -2.911107) (xy 4.013015 -2.871796) (xy 4.017716 -2.859144) (xy 4.03783 -2.825292)
+					(xy 4.045356 -2.816785) (xy 4.077885 -2.792661) (xy 4.09171 -2.786805) (xy 4.131814 -2.780547)
+					(xy 4.144282 -2.781126) (xy 4.183008 -2.792661) (xy 4.191061 -2.797538) (xy 4.220719 -2.824706)
+					(xy 4.22726 -2.833687) (xy 4.244361 -2.870037) (xy 4.247866 -2.882897) (xy 4.252373 -2.922207)
+					(xy 4.251908 -2.935885) (xy 4.244948 -2.975745) (xy 4.241429 -2.986853) (xy 4.223063 -3.022249)
+					(xy 4.21625 -3.030851) (xy 4.185352 -3.055466) (xy 4.171796 -3.061606) (xy 4.131814 -3.068167)
+					(xy 4.114691 -3.06724) (xy 4.076127 -3.056443) (xy 4.065929 -3.050998) (xy 4.036071 -3.024985)
+					(xy 4.028732 -3.014641) (xy 4.012428 -2.979067) (xy 4.00865 -2.964233) (xy 4.004613 -2.924357)
+					(xy 3.84501 -2.924357) (xy 3.843241 -2.93465) (xy 3.837908 -2.975696) (xy 3.834709 -3.017206) (xy 3.833643 -3.059179)
+					(xy 3.834053 -3.081893) (xy 3.836859 -3.12278) (xy 3.842324 -3.163666) (xy 3.850446 -3.204552)
+					(xy 3.85625 -3.226923) (xy 3.869173 -3.26546) (xy 3.88528 -3.301772) (xy 3.904571 -3.335857) (xy 3.909295 -3.3431)
+					(xy 3.935409 -3.376771) (xy 3.965684 -3.406206) (xy 4.000119 -3.431405) (xy 4.023007 -3.443955)
+					(xy 4.06074 -3.457912) (xy 4.102554 -3.466026) (xy 4.143147 -3.468334)
+				)
+			)
+		)
+	)
+	(property "Value" "NC3MAAH"
+		(at 3.81 22 0)
+		(layer "F.Fab")
+		(uuid "cca71585-916f-45a5-9555-dd3891a46a6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC3MAAH_Horizontal"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "281acd37-11c7-46dd-9295-397ea07c80b4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.neutrik.com/en/product/nc3maah"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c49cbac9-1bf4-4708-8410-ba83e41fc8b7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a0eacaa5-5087-43ab-b868-cbf6dc1f03be")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Manufacturer" "Neutrik"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "58be796d-0041-43fc-b064-571128c8edf9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Notes" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "413d0158-1a85-4144-b003-0a2399545ee6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Part Number" "NC3MAAH"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0db0d134-2497-465c-b727-a4eb875996a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Rated Current" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9ea1620-3d2e-4d68-94ab-70c2e33bb7ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part #" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d31baf9-2c87-470b-af57-653f5098315c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VC@OP" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e598384-1ce3-4019-b596-88faadb4d334")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -9.11 11.31)
+		(end -5.41 11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8574cc13-3ef3-488b-a76a-8e37e82b1123")
+	)
+	(fp_line
+		(start -9.11 17.9)
+		(end -9.11 11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b70453b0-14e1-4cd4-8d31-329f27ac452a")
+	)
+	(fp_line
+		(start -7.31 17.9)
+		(end -9.11 17.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4482c619-7cbe-474c-9bcc-26843e42adf1")
+	)
+	(fp_line
+		(start -7.31 17.9)
+		(end -7.31 20.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a19c9e0-60ce-4fc0-8c5c-f64ee312d08d")
+	)
+	(fp_line
+		(start -5.41 11.31)
+		(end -5.41 5.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d467fae6-06df-4ec8-99e4-b533e9d50dac")
+	)
+	(fp_line
+		(start -2.61 5.66)
+		(end -5.41 5.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "976c41c1-d1be-46cb-a473-99f55bdcec5c")
+	)
+	(fp_line
+		(start -2.61 5.66)
+		(end -2.61 -1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4aeadc6a-aaf3-494f-9ad5-d624c29086b9")
+	)
+	(fp_line
+		(start -1.190001 -1.54)
+		(end -2.61 -1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ac95a7e0-37ee-463a-afa6-7440f1fd06df")
+	)
+	(fp_line
+		(start 3.110001 -1.54)
+		(end 1.21 -1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5d4aec4c-4e4a-4886-95cd-0be5ab19eaff")
+	)
+	(fp_line
+		(start 4.51 -1.54)
+		(end 6.41 -1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11779c6e-c55e-4d35-8fe1-715fb89f67c7")
+	)
+	(fp_line
+		(start 10.23 -1.54)
+		(end 8.81 -1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17c4f8e6-6fea-46d4-9e5a-176edd0a93a4")
+	)
+	(fp_line
+		(start 10.23 5.66)
+		(end 10.23 -1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c5cafc6-d600-4cb3-b443-d8ceb0704823")
+	)
+	(fp_line
+		(start 10.23 5.66)
+		(end 13.03 5.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "93186ea2-58d2-4158-bb47-122e82927b28")
+	)
+	(fp_line
+		(start 13.03 11.31)
+		(end 13.03 5.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be396143-9ce9-40d4-afbc-589615299228")
+	)
+	(fp_line
+		(start 13.03 11.31)
+		(end 16.43 11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d7181a87-93c0-47ea-af7f-15f7a8a3900d")
+	)
+	(fp_line
+		(start 14.93 17.9)
+		(end 14.93 20.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb93fef0-b182-40d6-8a53-76f160c3fbb4")
+	)
+	(fp_line
+		(start 14.93 20.6)
+		(end -7.31 20.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "033371a3-b812-4579-8b56-96d3763b4710")
+	)
+	(fp_line
+		(start 16.43 17.9)
+		(end 14.93 17.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "950eab40-c60a-42bc-a589-b67fed774cd2")
+	)
+	(fp_line
+		(start 16.43 17.9)
+		(end 16.43 11.31)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e5678f1d-2593-4aee-a30c-7270732c0371")
+	)
+	(fp_line
+		(start 16.31 17.78)
+		(end -8.99 17.780001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "60a17784-1513-4455-b0a8-327548036a04")
+	)
+	(fp_line
+		(start -9.34 20.98)
+		(end -9.34 -2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f5f27316-8cc4-4c8a-9151-37057ab6a07d")
+	)
+	(fp_line
+		(start 16.66 -2.2)
+		(end -9.34 -2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "189861dc-8f03-479b-b8c9-31dc7460876c")
+	)
+	(fp_line
+		(start 16.66 20.98)
+		(end -9.34 20.98)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1b4b6472-e7eb-462c-9914-cadfe7cd693a")
+	)
+	(fp_line
+		(start 16.66 20.98)
+		(end 16.66 -2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7f1af9aa-c7de-40bf-9d48-6356860f753b")
+	)
+	(fp_line
+		(start -8.99 17.780001)
+		(end -8.989999 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eb6685cb-d328-4334-9363-4ed93baaf0b5")
+	)
+	(fp_line
+		(start -8.989999 11.43)
+		(end 16.31 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b9a86ea6-582a-43c9-b04f-505a01a0e545")
+	)
+	(fp_line
+		(start -7.19 20.48)
+		(end -7.19 17.78)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "18302f81-78bb-44d6-94f0-f903dc220f9a")
+	)
+	(fp_line
+		(start -5.29 5.78)
+		(end -5.289999 11.43)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a7b9f490-c81c-42f3-947c-74e3330a175c")
+	)
+	(fp_line
+		(start -5.29 5.78)
+		(end 12.91 5.78)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2338e1f5-7794-43a9-a4f8-1e8b5b384ad7")
+	)
+	(fp_line
+		(start -2.49 5.78)
+		(end -2.49 -1.420001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a72b497e-479b-43f0-b3aa-a680065e5ad1")
+	)
+	(fp_line
+		(start 10.11 -1.42)
+		(end -2.49 -1.420001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3ca68880-1827-42c7-9524-7988e2885974")
+	)
+	(fp_line
+		(start 10.11 5.78)
+		(end 10.11 -1.42)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bc7e9eec-c550-4931-b7ee-585b4dd5072b")
+	)
+	(fp_line
+		(start 12.91 11.43)
+		(end 12.91 5.78)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2e24c770-5479-492e-83c3-b0460c638960")
+	)
+	(fp_line
+		(start 14.81 17.78)
+		(end 14.81 20.479999)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bdf4aeff-285d-49e8-8281-9cf5929f7982")
+	)
+	(fp_line
+		(start 14.81 20.479999)
+		(end -7.19 20.48)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e61e5936-31ca-4262-99bc-9101ad3bc0e6")
+	)
+	(fp_line
+		(start 16.31 11.43)
+		(end 16.31 17.78)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cfca30af-7a6f-4e7e-9fd6-cb755f5c4e56")
+	)
+	(fp_line
+		(start 16.31 17.78)
+		(end -8.99 17.780001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d43aa9cb-425a-41fa-b7d3-d4c3493c093f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.81 15.43 0)
+		(layer "F.Fab")
+		(uuid "92d1553a-715c-4fe5-9139-b12659dbbc6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 8.89)
+		(size 1.6 1.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "865c46c5-391c-426a-a8a0-3904178b0ebb")
+	)
+	(pad "" np_thru_hole circle
+		(at 7.62 13.97)
+		(size 1.6 1.6)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ea94a47b-e7e3-46da-ad71-48c2de13e9a2")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3.4 3.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dd2a18ba-e9dc-47df-b083-3f9b972285b2")
+	)
+	(pad "2" thru_hole circle
+		(at 7.62 0)
+		(size 3.4 3.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c0141eeb-ce0e-43b2-b95b-b2e1db2d8b92")
+	)
+	(pad "3" thru_hole circle
+		(at 3.81 0)
+		(size 2.9 2.9)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c45f8f53-fc3f-473d-99ee-852c9f614694")
+	)
+	(pad "G" thru_hole circle
+		(at 3.81 5.08)
+		(size 2.9 2.9)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8383086d-082f-43b9-89bb-2f2f719e2add")
+	)
+	(model "/Users/till/Documents/Projects/Personal/SmallDSP/Libs/Project_3D.3dshapes/NC3MAAH.stp"
+		(offset
+			(xyz 3.75 -17.75 12.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

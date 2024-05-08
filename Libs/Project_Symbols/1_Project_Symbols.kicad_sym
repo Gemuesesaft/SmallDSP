@@ -261,7 +261,7 @@
 			(pin input line
 				(at 16.51 -5.08 180)
 				(length 2.54)
-				(name "Xtal_In/MCLK_In"
+				(name "Xtal_In"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -275,6 +275,7 @@
 						)
 					)
 				)
+				(alternate "MCLK_In" input clock)
 			)
 			(pin output line
 				(at 16.51 5.08 180)
@@ -1954,7 +1955,43 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "AKM Audio Codec"
+		(property "Description" "AKM 4 Channel Audio Codec"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "AKM(Asahi Kasei Microdevices)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part #" "AK4619VN"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C3034747"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "I2C device address" "0b001000X"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2330,7 +2367,7 @@
 			(pin input line
 				(at -10.16 -11.43 0)
 				(length 2.54)
-				(name "AD0/~{CS}"
+				(name "AD0"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2344,11 +2381,12 @@
 						)
 					)
 				)
+				(alternate "~{CS}" input line)
 			)
 			(pin input clock
 				(at -10.16 -1.27 0)
 				(length 2.54)
-				(name "SCL/SCLK"
+				(name "SCL"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2362,6 +2400,7 @@
 						)
 					)
 				)
+				(alternate "SCLK" input clock)
 			)
 			(pin input line
 				(at -10.16 -6.35 0)
@@ -2381,10 +2420,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
+			(pin open_collector line
 				(at -10.16 -3.81 0)
 				(length 2.54)
-				(name "SDA/MISO"
+				(name "SDA"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2398,6 +2437,7 @@
 						)
 					)
 				)
+				(alternate "MISO" output line)
 			)
 			(pin output line
 				(at 10.16 13.97 180)
