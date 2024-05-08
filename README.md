@@ -8,7 +8,7 @@ environment and pretty powerful for its price.
 
 Current status:
 - Dual: Rev 1.1: Layout finished, functionality has to be validated.
-- Maxi: Rev 1.0 functional, layout of rev 2.0 almost finished.
+- Maxi: Rev 1.0 functional, layout of rev 2.0 finished and production ready, has to be evaluated.
         AES17 audio measurements of rev 1.0 available. 
 - Mini: Nothing done yet.
 - Micro: Nothing done yet.
